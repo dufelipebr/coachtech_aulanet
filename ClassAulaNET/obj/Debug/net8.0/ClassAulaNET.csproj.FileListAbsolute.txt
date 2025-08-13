@@ -1,0 +1,11 @@
+C:\GIT\aulanet\ClassAulaNET\bin\Debug\net8.0\ClassAulaNET.deps.json
+C:\GIT\aulanet\ClassAulaNET\bin\Debug\net8.0\ClassAulaNET.dll
+C:\GIT\aulanet\ClassAulaNET\bin\Debug\net8.0\ClassAulaNET.pdb
+C:\GIT\aulanet\ClassAulaNET\obj\Debug\net8.0\ClassAulaNET.GeneratedMSBuildEditorConfig.editorconfig
+C:\GIT\aulanet\ClassAulaNET\obj\Debug\net8.0\ClassAulaNET.AssemblyInfoInputs.cache
+C:\GIT\aulanet\ClassAulaNET\obj\Debug\net8.0\ClassAulaNET.AssemblyInfo.cs
+C:\GIT\aulanet\ClassAulaNET\obj\Debug\net8.0\ClassAulaNET.csproj.CoreCompileInputs.cache
+C:\GIT\aulanet\ClassAulaNET\obj\Debug\net8.0\ClassAulaNET.dll
+C:\GIT\aulanet\ClassAulaNET\obj\Debug\net8.0\refint\ClassAulaNET.dll
+C:\GIT\aulanet\ClassAulaNET\obj\Debug\net8.0\ClassAulaNET.pdb
+C:\GIT\aulanet\ClassAulaNET\obj\Debug\net8.0\ref\ClassAulaNET.dll
